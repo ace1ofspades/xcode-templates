@@ -1,0 +1,123 @@
+/*
+   Localizable.strings
+
+
+   Created by Yusuf tekin on 2025-01-28.
+
+ */
+
+// MARK: - Common
+"/Common/Cancel" = "Cancel";
+"/Common/Ok" = "OK";
+"/Common/Choose" = "Choose";
+"/Common/Edit" = "Edit";
+"/Common/Continue" = "Continue";
+"/Common/Leave" = "Leave";
+"/Common/Close" = "Close";
+"/Common/Search" = "Search";
+"/Common/Password" = "Password";
+"/Common/Email" = "Email";
+"/Common/LastName" = "Last Name";
+"/Common/FirstName" = "First Name";
+"/Common/Guest" = "Guest";
+"/Common/Update" = "Update";
+"/Common/TryAgain" = "Try again";
+"/Common/Send" = "Send";
+"/Common/Save" = "Save";
+"/Common/From" = "From";
+
+// MARK: - Errors
+"/Error/Error" = "Error";
+"/Error/UserNotFound" = "User Not Found";
+"/Error/UnknownError" = "An unknown error occured.";
+"/Error/UnexpectedError" = "An unexpected error occured. Please try again later.";
+"/Error/TimeOut" = "Request time out!";
+"/Error/MediaFileValidationError" = "Videolar için en fazla %@MB ve %@ saniye\nFotoğraflar için en fazla %@MB";
+"/Error/VideoDurationValidationError" = "Videolar için en fazla %@ saniye\nFotoğraflar için en fazla %@MB";
+"/Error/NoPersonalInfoError" = "Your email or name cannot be used.";
+"/Error/NoSequentialNumbersError" = "Sequential numbers are not allowed.";
+"/Error/MatchingPasswordsErrorMessage" = "Passwords do not match";
+"/Error/InvalidCardName" = "Invalid card name";
+"/Error/InvalidCardNumber" = "Invalid card number";
+"/Error/InvalidExpireDate" = "Invalid expire date";
+"/Error/InvalidSecurityCode" = "Invalid security code";
+
+// MARK: - Date
+"/Date/FormatYear" = "%@ Year";
+"/Date/FormatMonth" = "%@ Month";
+"/Date/FormatWeek" = "%@ Week";
+"/Date/FormatDay" = "%@ Day";
+"/Date/FormatHour" = "%@ Hour";
+"/Date/FormatMinute" = "%@ Minute";
+"/Date/FormatSecond" = "%@ Second";
+"/Date/MemberForYear" = "Member for %@ year";
+"/Date/MemberForMonth" = "Member for %@ month";
+"/Date/NewMember" = "New member";
+"/Date/FormatSecondShort" = "%@ Sec";
+
+// MARK: - SharedDomain
+"/SharedDomain/AgreementType/PrivacyPolicy" = "Privacy Policy";
+"/SharedDomain/AgreementType/TermsOfUse" = "TermsOfUse";
+"/SharedDomain/AgreementType/TermsAndConditions" = "Terms & Conditions";
+"/SharedDomain/AgreementType/CookiePolicy" = "Cookies";
+"/SharedDomain/AgreementType/UserAgreement" = "User Agreement";
+"/SharedDomain/AgreementType/ContentPolicy" = "Content Policy";
+"/SharedDomain/AgreementType/DistanceSalesContract" = "Distance Sale Contract";
+
+// MARK: - TabItems
+"/TabItems/Home" = "Home";
+"/TabItems/Profile" = "Profile";
+
+// MARK: - Home
+"/Home/HeaderMessage" = "Hello, ";
+
+// MARK: - RegisterView
+"/RegisterView/Title" = "Create";
+"/RegisterView/Description" = "An Account";
+"/RegisterView/OrUsing" = "Or Using";
+"/RegisterView/AgreementDescription" = "By continuing, you agree to the %@.";
+"/RegisterView/RetypePassword" = "Retype Password";
+
+// MARK: - LoginView
+"/LoginView/Title" = "Welcome";
+"/LoginView/Description" = "Register to enjoy roaming";
+"/LoginView/ForgotPassword" = "I forgot my password";
+"/LoginView/Login" = "Login";
+"/LoginView/OrUsing" = "Or Using";
+"/LoginView/DontHaveAnAccount" = "Don't have an account";
+"/LoginView/SignUp" = "Sign Up";
+"/LoginView/Skip" = "Skip";
+
+// MARK: - OnboardingView
+"/OnboardingView/Finish" = "Finish";
+"/OnboardingView/Next" = "Next";
+"/OnboardingView/Skip" = "Skip";
+
+// MARK: - AppSplash
+"/AppSplash/pleaseUpdate" = "Please Update the App";
+"/AppSplash/pleaseUpdateDesctiption" = "Your app is outdated. Please update for a better experience.";
+"/AppSplash/couldNotConnect" = "Could not connect to server";
+"/AppSplash/couldNotConnectDescription" = "The server could not complete the requested operations. Please try again later.";
+
+// MARK: - Profile
+"/Profile/Title" = "Profile";
+"/Profile/Language" = "Language";
+
+// MARK: - ActivateCode
+"/ActivateCode/pageTitle" = "Enter the";
+"/ActivateCode/pageSecondTitle" = "verification code";
+"/ActivateCode/mailDescription" = "Please enter the signle-use code sent to your e-mail address %@ into the field below. %@";
+"/ActivateCode/checkSpam" = "Please check your spam folder";
+"/ActivateCode/resendCode" = "Resend code";
+
+// MARK: - CreateNewPassword
+"/CreateNewPassword/pageTitle" = "Create";
+"/CreateNewPassword/pageSecondTitle" = "new password";
+"/CreateNewPassword/newPasswordPlaceholder" = "New Password";
+
+// MARK: - ForgetPassword
+"/ForgetPassword/pageTitle" = "I forgot";
+"/ForgetPassword/pageSecondTitle" = "my password";
+
+// MARK: - LanguageView
+"/LanguageView/pageTitle" = "Language";

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Kind</key>
+    <string>Xcode.Xcode3.ProjectTemplateUnitKind</string>
+    <key>Identifier</key>
+    <string>com.yourcompany.BasicSwiftUITemplate</string>
+    <key>Concrete</key>
+    <true/>
+    <key>Description</key>
+    <string>Temel bir SwiftUI projesi oluşturur.</string>
+    <key>SortOrder</key>
+    <integer>1</integer>
+    <key>Ancestors</key>
+    <array>
+        <string>com.apple.dt.unit.applicationBase.SwiftUI</string>
+        <string>com.apple.dt.unit.multiPlatform.base</string>
+    </array>
+
+    <key>Project</key>
+    <dict>
+        <key>Configurations</key>
+        <dict>
+            <key>Development</key>
+            <dict>
+                <key>ONLY_ACTIVE_ARCH</key>
+                <string>YES</string>
+                <key>GCC_OPTIMIZATION_LEVEL</key>
+                <string>0</string>
+                <key>GCC_PREPROCESSOR_DEFINITIONS</key>
+                <string>DEBUG=1 $(inherited)</string>
+                <key>MTL_ENABLE_DEBUG_INFO</key>
+                <string>INCLUDE_SOURCE</string>
+                <key>ENABLE_TESTABILITY</key>
+                <string>YES</string>
+                
+                <!-- !!!:20150416 Is it really appropriate for this to be different for Debug 
+                 -->
+                <key>GCC_DYNAMIC_NO_PIC</key>
+                <string>NO</string>
+                <key>DEBUG_INFORMATION_FORMAT</key>
+                <string>dwarf</string>
+            </dict>
+            <key>Preprod</key>
+            <dict>
+                <key>ENABLE_NS_ASSERTIONS</key>
+                <string>NO</string>
+                <key>MTL_ENABLE_DEBUG_INFO</key>
+                <string>NO</string>
+                <key>DEBUG_INFORMATION_FORMAT</key>
+                <string>dwarf-with-dsym</string>
+            </dict>
+            <key>Production</key>
+            <dict>
+                <key>ENABLE_NS_ASSERTIONS</key>
+                <string>NO</string>
+                <key>MTL_ENABLE_DEBUG_INFO</key>
+                <string>NO</string>
+                <key>DEBUG_INFORMATION_FORMAT</key>
+                <string>dwarf-with-dsym</string>
+            </dict>
+        </dict>
+    </dict>
+
+
+
+    <key>Targets</key>
+    <array>
+        <dict>
+            <key>TargetIdentifier</key>
+            <string>com.apple.dt.applicationTarget</string>
+            <key>SharedSettings</key>
+            <dict>
+                <key>ENABLE_PREVIEWS</key>
+                <string>YES</string>
+                <key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
+                <string>AppIcon</string>
+                <key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
+                <string>AccentColor</string>
+            </dict>
+            <!--<key>PackageProductDependencies</key>
+            <array>
+                <string>DesignSystem</string>
+                <string>UtilityHelper</string>
+                <string>Networking</string>
+            </array>
+            -->
+        </dict>
+    </array>
+
+    <key>Definitions</key>
+    <dict>
+        <key>../Packages</key>
+        <dict>
+            <key>Path</key>
+            <string>Packages</string>
+            <key>Group</key>
+            <string>.</string>
+            <key>CreateIntermediateGroups</key>
+            <true/>
+            <key>ReferenceInPlace</key>
+            <true/>
+        </dict>
+    </dict>
+
+    <key>Nodes</key>
+    <array>
+        <string>../Packages</string>
+    </array>
+
+    <!--<key>PackageReferences</key>
+    <array>
+        <dict>
+            <key>Identifier</key>
+            <string>DesignSystem</string>
+            <key>Kind</key>
+            <string>localPackage</string>
+            <key>Location</key>
+            <string>Packages/DesignSystem</string>
+        </dict>
+        <dict>
+            <key>Identifier</key>
+            <string>UtilityHelper</string>
+            <key>Kind</key>
+            <string>localPackage</string>
+            <key>Location</key>
+            <string>Packages/UtilityHelper</string>
+        </dict>
+    </array>
+     -->
+</dict>
+</plist>

@@ -1,0 +1,17 @@
+
+[
+    {
+        "name": "production",
+        "webURLHost": "example.com",
+        "apiBaseURL": "https://api.example.com",
+        "webSocketURL": "wss://api.example.com/ws"
+        "cdnUrl": "https://cdn.example.com"
+    },
+    {
+        "name": "stage",
+        "webURLHost": "web-stage.example.com",
+        "apiBaseURL": "https://api-stage.example.com",
+        "webSocketURL": "wss://api-stage.example.com/ws"
+        "cdnUrl": "https://cdn.stage-example.com"
+    }
+]

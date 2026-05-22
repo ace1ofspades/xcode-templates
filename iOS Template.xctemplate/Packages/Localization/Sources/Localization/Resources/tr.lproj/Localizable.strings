@@ -1,0 +1,123 @@
+/*
+   Localizable.strings (Türkçe)
+
+
+   Created by Yusuf tekin on 2025-01-28.
+
+ */
+
+// MARK: - Common
+"/Common/Cancel" = "İptal";
+"/Common/Ok" = "Tamam";
+"/Common/Choose" = "Seç";
+"/Common/Edit" = "Düzenle";
+"/Common/Continue" = "Devam Et";
+"/Common/Leave" = "Ayrıl";
+"/Common/Close" = "Kapat";
+"/Common/Search" = "Ara";
+"/Common/Password" = "Şifre";
+"/Common/Email" = "E-posta";
+"/Common/LastName" = "Soyad";
+"/Common/FirstName" = "Ad";
+"/Common/Guest" = "Misafir";
+"/Common/Update" = "Güncelle";
+"/Common/TryAgain" = "Tekrar Dene";
+"/Common/Send" = "Gönder";
+"/Common/Save" = "Kaydet";
+"/Common/From" = "Nereden";
+
+// MARK: - Errors
+"/Error/Error" = "Hata";
+"/Error/UserNotFound" = "Kullanıcı Bulunamadı";
+"/Error/UnknownError" = "Bilinmeyen bir hata oluştu.";
+"/Error/UnexpectedError" = "Beklenmeyen bir hata oluştu. Lütfen daha sonra tekrar deneyin.";
+"/Error/TimeOut" = "İstek zaman aşımına uğradı!";
+"/Error/MediaFileValidationError" = "Videolar için en fazla %@MB ve %@ saniye\nFotoğraflar için en fazla %@MB";
+"/Error/VideoDurationValidationError" = "Videolar için en fazla %@ saniye\nFotoğraflar için en fazla %@MB";
+"/Error/NoPersonalInfoError" = "E-posta adresiniz veya adınız kullanılamaz.";
+"/Error/NoSequentialNumbersError" = "Ardışık numaralara izin verilmez.";
+"/Error/MatchingPasswordsErrorMessage" = "Şifreler eşleşmiyor";
+"/Error/InvalidCardName" = "Geçersiz kart adı";
+"/Error/InvalidCardNumber" = "Geçersiz kart numarası";
+"/Error/InvalidExpireDate" = "Geçersiz son kullanma tarihi";
+"/Error/InvalidSecurityCode" = "Geçersiz güvenlik kodu";
+
+// MARK: - Date
+"/Date/FormatYear" = "%@ Yıl";
+"/Date/FormatMonth" = "%@ Ay";
+"/Date/FormatWeek" = "%@ Hafta";
+"/Date/FormatDay" = "%@ Gün";
+"/Date/FormatHour" = "%@ Saat";
+"/Date/FormatMinute" = "%@ Dakika";
+"/Date/FormatSecond" = "%@ Saniye";
+"/Date/MemberForYear" = "%@  yıldır üye";
+"/Date/MemberForMonth" = "%@  aydır üye";
+"/Date/NewMember" = "Yeni üye";
+"/Date/FormatSecondShort" = "%@ Sn";
+
+// MARK: - SharedDomain
+"/SharedDomain/AgreementType/PrivacyPolicy" = "Gizlilik Politikası";
+"/SharedDomain/AgreementType/TermsOfUse" = "Kullanım Koşulları";
+"/SharedDomain/AgreementType/TermsAndConditions" = "Şartlar ve Koşullar";
+"/SharedDomain/AgreementType/CookiePolicy" = "Çerezler";
+"/SharedDomain/AgreementType/UserAgreement" = "Kullanıcı Sözleşmesi";
+"/SharedDomain/AgreementType/ContentPolicy" = "İçerik Politikası";
+"/SharedDomain/AgreementType/DistanceSalesContract" = "Mesafeli Satış Sözleşmesi";
+
+// MARK: - TabItems
+"/TabItems/Home" = "Ana Sayfa";
+"/TabItems/Profile" = "Profil";
+
+// MARK: - Home
+"/Home/HeaderMessage" = "Merhaba, ";
+
+// MARK: - RegisterView
+"/RegisterView/Title" = "Hesap";
+"/RegisterView/Description" = "Oluştur";
+"/RegisterView/OrUsing" = "Veya Şununla";
+"/RegisterView/AgreementDescription" = "Devam ederek %@ kabul etmiş olursunuz.";
+"/RegisterView/RetypePassword" = "Şifreyi Tekrar Girin";
+
+// MARK: - LoginView
+"/LoginView/Title" = "Hoş Geldiniz";
+"/LoginView/Description" = "Dolaşımın keyfini çıkarmak için kaydolun";
+"/LoginView/ForgotPassword" = "Şifremi unuttum";
+"/LoginView/Login" = "Giriş Yap";
+"/LoginView/OrUsing" = "Veya Şununla";
+"/LoginView/DontHaveAnAccount" = "Hesabınız yok mu";
+"/LoginView/SignUp" = "Kaydol";
+"/LoginView/Skip" = "Atla";
+
+// MARK: - OnboardingView
+"/OnboardingView/Finish" = "Bitir";
+"/OnboardingView/Next" = "İleri";
+"/OnboardingView/Skip" = "Atla";
+
+// MARK: - AppSplash
+"/AppSplash/pleaseUpdate" = "Lütfen Uygulamayı Güncelleyin";
+"/AppSplash/pleaseUpdateDesctiption" = "Uygulamanız güncel değil. Daha iyi bir deneyim için lütfen güncelleyin.";
+"/AppSplash/couldNotConnect" = "Sunucuya bağlanılamadı";
+"/AppSplash/couldNotConnectDescription" = "Sunucu istenen işlemleri tamamlayamadı. Lütfen daha sonra tekrar deneyin.";
+
+// MARK: - Profile
+"/Profile/Title" = "Profil";
+"/Profile/Language" = "Dil";
+
+// MARK: - ActivateCode
+"/ActivateCode/pageTitle" = "Doğrulama";
+"/ActivateCode/pageSecondTitle" = "kodunu girin";
+"/ActivateCode/mailDescription" = "Lütfen %@ e-posta adresinize gönderilen tek kullanımlık kodu aşağıdaki alana girin. %@";
+"/ActivateCode/checkSpam" = "Lütfen spam klasörünüzü kontrol edin";
+"/ActivateCode/resendCode" = "Kodu yeniden gönder";
+
+// MARK: - CreateNewPassword
+"/CreateNewPassword/pageTitle" = "Yeni";
+"/CreateNewPassword/pageSecondTitle" = "şifre oluştur";
+"/CreateNewPassword/newPasswordPlaceholder" = "Yeni Şifre";
+
+// MARK: - ForgetPassword
+"/ForgetPassword/pageTitle" = "Şifremi";
+"/ForgetPassword/pageSecondTitle" = "unuttum";
+
+// MARK: - LanguageView
+"/LanguageView/pageTitle" = "Dil";
